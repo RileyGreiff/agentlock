@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+# AgentLock internal directory in working repos
+.agentlock/
+
+# Local Claude Code state (not the committed sample repo's .claude/)
+.claude/settings.local.json
+

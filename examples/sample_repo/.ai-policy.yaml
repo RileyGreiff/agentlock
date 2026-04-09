@@ -1,0 +1,50 @@
+version: 1
+
+default:
+  read: allow
+  write: deny
+  delete: deny
+  suggest: allow
+
+rules:
+  - path: ".ai-policy.yaml"
+    read: allow
+    write: deny
+    delete: deny
+    suggest: deny
+
+  - path: ".agentlock/**"
+    read: deny
+    write: deny
+    delete: deny
+    suggest: deny
+
+  - path: ".claude/**"
+    read: allow
+    write: deny
+    delete: deny
+    suggest: deny
+
+  - path: "src/core/**"
+    read: allow
+    write: deny
+    delete: deny
+    suggest: allow
+
+  - path: "docs/**"
+    read: allow
+    write: allow
+    delete: deny
+    suggest: allow
+
+  - path: "tests/**"
+    read: allow
+    write: allow
+    delete: allow
+    suggest: allow
+
+  - path: "secrets/**"
+    read: deny
+    write: deny
+    delete: deny
+    suggest: deny
